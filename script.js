@@ -31,10 +31,6 @@ form.addEventListener('change', () => {
 
 form.addEventListener('submit', async e => {
     e.preventDefault();
-    if (!FORM_ID) {
-        $('error').textContent = 'Formularul nu este încă activ. Răspunsul nu a fost trimis.';
-        return;
-    }
     const name = form.elements.name.value.trim();
     const adults = form.elements.adults.value;
     const data = new FormData();
